@@ -25,18 +25,23 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="header" data-header>
+  <div class="head-l">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span class="menu-btn-l">Menu</span></button>
+    <nav class="nav" aria-label="Site">
+      <a href="#cottage">The cottage</a>
+      <a href="#deck">The deck</a>
+      <a href="#hosts">Your hosts</a>
+    </nav>
+  </div>
   <a class="logo" href="#top" aria-label="Eyvík Cottages, home">
-    <span class="logo-word" aria-hidden="true"><em>Eyvík</em> Cottages</span>
-    <span class="logo-sub" aria-hidden="true">Five cottages<span class="logo-sub-x"> · Grímsnes, South Iceland</span></span>
+    <span class="logo-word" aria-hidden="true">Eyvík</span>
+    <span class="logo-sub" aria-hidden="true">Cottages · Hestvatn</span>
   </a>
-  <nav class="nav" aria-label="Site">
-    <a href="#cottage">The cottage</a>
-    <a href="#deck">The deck</a>
-    <a href="#hosts">Your hosts</a>
-    <a href="#plan">Plan a stay</a>
-  </nav>
-  <button class="pill pill--head" type="button" data-book data-house="A" aria-haspopup="dialog"><span>Check dates</span></button>
-  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn-l">Menu</span><i aria-hidden="true"></i></button>
+  <div class="head-r">
+    <a class="nav-plan" href="#plan">Plan a stay</a>
+    <button class="pill pill--head" type="button" data-book data-house="A" aria-haspopup="dialog"><span>Check dates</span></button>
+    <button class="head-book" type="button" data-book data-house="A" aria-haspopup="dialog">Book</button>
+  </div>
 </header>
 
 <div class="menu" id="menu" tabindex="-1" hidden>
@@ -44,7 +49,8 @@
     <a href="#cottage" style="--i:0">The cottage</a>
     <a href="#deck" style="--i:1">The deck</a>
     <a href="#hosts" style="--i:2">Your hosts</a>
-    <a href="#plan" style="--i:3">Plan a stay</a>
+    <a href="#around" style="--i:3">Around Eyvík</a>
+    <a href="#plan" style="--i:4">Plan a stay</a>
   </nav>
   <button class="pill pill--light menu-book" type="button" data-book data-house="A" aria-haspopup="dialog"><span>Check dates</span></button>
 </div>
@@ -60,11 +66,14 @@
     </div>
     <div class="hero-content">
       <div class="hero-title">
-        <h1 class="h1 hero-h" id="hero-h" data-split aria-label="Five cottages above the lake.">Five cottages above the <span class="flip" data-flip aria-hidden="true"><span class="flip-in">lake</span></span>.</h1>
+        <h1 class="hero-h" id="hero-h" data-split aria-label="Five cottages above the lake.">Five cottages above the <span class="flip" data-flip aria-hidden="true"><span class="flip-in">lake</span></span>.</h1>
         <p class="hero-sub">A hot tub with natural hot water on every deck, Hekla on the horizon, and the Golden Circle a short drive from the door.</p>
       </div>
-      <p class="hero-place label">Eyvík · Grímsnes · South Iceland</p>
-      <button class="pill hero-pill" type="button" data-book data-house="A" aria-haspopup="dialog"><span>Check dates</span></button>
+      <div class="hero-bar">
+        <p class="hero-place label">Hestvatn · Grímsnes</p>
+        <button class="pill hero-pill" type="button" data-book data-house="A" aria-haspopup="dialog"><span>Check dates</span></button>
+        <p class="hero-meta label">Five cottages<span class="hero-meta-x"> · Two guests each</span></p>
+      </div>
     </div>
   </section>
 
@@ -177,6 +186,39 @@
   </section>
 
   
+  
+  <section class="voices" id="voices" aria-labelledby="voices-l" aria-roledescription="carousel">
+    <h2 class="label rv-label" id="voices-l">Guests, in their own words</h2>
+    <div class="voices-stage" aria-live="polite">
+      <figure class="voice is-on" data-voice>
+        <blockquote><p>“Smári even texted us at night when Northern Lights appeared. It was magical!!”</p></blockquote>
+        <figcaption class="label">Theresa <span>·</span> Cottage A <span>·</span> March 2026</figcaption>
+      </figure>
+      <figure class="voice" data-voice aria-hidden="true">
+        <blockquote><p>“Had likely the most blissful experience of the entire Iceland trip sitting in sound proofed silence (courtesy of the moss) overlooking Hestvatn Lake.”</p></blockquote>
+        <figcaption class="label">Bob <span>·</span> Cottage E <span>·</span> September 2026</figcaption>
+      </figure>
+      <figure class="voice" data-voice aria-hidden="true">
+        <blockquote><p>“…spotted a lot of Icelandic wildlife – a blue morph Artic fox, and beautiful white ptarmigan on our deck.”</p></blockquote>
+        <figcaption class="label">Elizabeth <span>·</span> Cottage D <span>·</span> May 2026</figcaption>
+      </figure>
+      <figure class="voice" data-voice aria-hidden="true">
+        <blockquote><p>“You can see the sunrise from the couch.”</p></blockquote>
+        <figcaption class="label">Nora <span>·</span> Cottage A</figcaption>
+      </figure>
+      <figure class="voice" data-voice aria-hidden="true">
+        <blockquote><p>“Winter was a beautiful time to visit, and although rural this was still accessible.”</p></blockquote>
+        <figcaption class="label">Nicky <span>·</span> Cottage A</figcaption>
+      </figure>
+    </div>
+    <div class="voices-nav">
+      <button class="arrow arrow--prev voices-prev" type="button" aria-label="Previous review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <p class="label voices-count" aria-hidden="true"><span data-voice-n>01</span><i></i><span>05</span></p>
+      <button class="arrow arrow--next voices-next" type="button" aria-label="Next review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <p class="voices-foot">4.97 to 4.99 across the five cottages on Airbnb, from 1,264 reviews.</p>
+  </section>
+
   <section class="band" id="hosts" aria-labelledby="host-l">
     <div class="band-in">
       <h2 class="label rv-label" id="host-l">Your hosts</h2>
@@ -193,6 +235,71 @@
   </section>
 
   
+  
+  <section class="where" id="around" aria-labelledby="where-h">
+    <div class="where-copy">
+      <h2 class="label rv-label">Around Eyvík</h2>
+      <p class="copy" id="where-h" data-lines>In the middle of the Golden Circle, with the lake a walk away.</p>
+      <ol class="where-list">
+          <li><button type="button" data-to="hestvatn"><span class="where-n">Hestvatn</span><span class="where-t"><b>5</b> min on foot</span></button></li>
+          <li><button type="button" data-to="kerid"><span class="where-n">Kerið crater</span><span class="where-t"><b>11</b> min</span></button></li>
+          <li><button type="button" data-to="selfoss"><span class="where-n">Selfoss</span><span class="where-t"><b>20</b> min</span></button></li>
+          <li><button type="button" data-to="lagoon"><span class="where-n">Secret Lagoon</span><span class="where-t"><b>32</b> min</span></button></li>
+          <li><button type="button" data-to="geysir"><span class="where-n">Geysir</span><span class="where-t"><b>35</b> min</span></button></li>
+          <li><button type="button" data-to="gullfoss"><span class="where-n">Gullfoss</span><span class="where-t"><b>45</b> min</span></button></li>
+          <li><button type="button" data-to="thing"><span class="where-n">Þingvellir</span><span class="where-t"><b>48</b> min</span></button></li>
+      </ol>
+      <p class="where-note">Drive times from the cottages. The farm road is cleared whenever it snows.</p>
+    </div>
+    <figure class="where-map">
+        <svg class="map" viewBox="0 0 806 588" role="img" aria-labelledby="map-t">
+          <title id="map-t">Map of the Golden Circle: Eyvík sits between Lake Hestvatn and Kerið crater, with drive times to Selfoss, Secret Lagoon, Geysir, Gullfoss and Þingvellir, and Hekla to the east</title>
+          <g class="m-grat">
+            <path d="M0 203H806M0 406H806M142 0V588M363 0V588M585 0V588"/>
+            <text x="798" y="197" text-anchor="end">64.2°N</text><text x="798" y="400" text-anchor="end">64.0°N</text>
+            <text x="148" y="580">21.0°W</text><text x="369" y="580">20.5°W</text><text x="591" y="580">20.0°W</text>
+          </g>
+          <g class="m-base">
+            <path class="m-sea" d="M0 538C120 550 262 568 430 598H0Z"/>
+            <path class="m-coast" d="M0 538C120 550 262 568 430 598"/>
+            <text class="m-water" x="40" y="572">North Atlantic</text>
+            <path class="m-lake" d="M62 170C88 168 104 196 100 228C97 262 110 290 92 306C72 322 50 296 52 264C54 236 40 200 62 170Z"/>
+            <text class="m-water m-water--lake" x="58" y="338">Þingvallavatn</text>
+            <path class="m-lake" d="M270 392C282 385 300 393 298 406C296 419 279 423 271 414C264 406 262 398 270 392Z"/>
+            <path class="m-river" d="M531 74C505 150 440 205 395 268S330 395 286 428S190 440 152 468S98 520 66 544"/>
+            <path class="m-hekla" d="M700 428Q716 404 731 397Q748 401 770 428M744 428Q756 414 768 412Q778 416 790 428"/>
+          </g>
+          <g class="m-routes">
+            <path data-r="hestvatn" class="m-walk" d="M259 370Q271 380 278 394"/>
+            <path data-r="kerid" d="M259 370Q225 358 193 364" pathLength="1"/>
+            <path data-r="selfoss" d="M259 370Q225 358 193 364Q162 405 143 473" pathLength="1"/>
+            <path data-r="lagoon" d="M259 370C320 336 382 300 448 266" pathLength="1"/>
+            <path data-r="thing" d="M259 370C222 300 132 232 84 146" pathLength="1"/>
+            <path data-r="geysir" d="M259 370C330 302 418 205 451 91" pathLength="1"/>
+            <path data-r="gullfoss" d="M259 370C330 302 418 205 451 91Q491 70 531 74" pathLength="1"/>
+            <path class="m-sight" d="M266 372L700 412"/>
+          </g>
+          <g class="m-places">
+            <g class="m-pt" data-p="hestvatn"><circle cx="284" cy="404" r="3"/><text x="304" y="420">Hestvatn</text></g>
+            <g class="m-pt" data-p="kerid"><circle cx="193" cy="364" r="3.5"/><text x="183" y="352" text-anchor="end">Kerið</text></g>
+            <g class="m-pt" data-p="selfoss"><circle cx="143" cy="473" r="3.5"/><text x="131" y="490" text-anchor="end">Selfoss</text></g>
+            <g class="m-pt" data-p="lagoon"><circle cx="448" cy="266" r="3.5"/><text x="462" y="271">Secret Lagoon</text></g>
+            <g class="m-pt" data-p="geysir"><circle cx="451" cy="91" r="3.5"/><text x="439" y="84" text-anchor="end">Geysir</text></g>
+            <g class="m-pt" data-p="gullfoss"><circle cx="531" cy="74" r="3.5"/><text x="545" y="79">Gullfoss</text></g>
+            <g class="m-pt" data-p="thing"><circle cx="84" cy="146" r="3.5"/><text x="98" y="132">Þingvellir</text></g>
+            <g class="m-pt m-pt--peak"><text x="792" y="464" text-anchor="end">Hekla</text><text class="m-small" x="792" y="484" text-anchor="end">From the decks</text></g>
+            <text class="m-small" x="14" y="414">← Reykjavík</text>
+            <g class="m-north"><path d="M770 64V30M763 40L770 30L777 40"/><text x="770" y="80" text-anchor="middle">N</text></g>
+          </g>
+          <g class="m-home">
+            <circle class="m-ring" cx="259" cy="370" r="7"/>
+            <circle class="m-dot" cx="259" cy="370" r="6"/>
+            <text class="m-home-t" x="246" y="404" text-anchor="end">Eyvík</text>
+          </g>
+        </svg>
+    </figure>
+  </section>
+
   <section class="plan" id="plan" aria-labelledby="plan-h">
     <figure class="plan-media rv-img"><div class="frame"><img src="assets/img/plan-1600.webp" srcset="assets/img/plan-900.webp 900w, assets/img/plan-1600.webp 1600w" sizes="(min-width:1024px) 41vw, 100vw" alt="A cottage in the low autumn sun, golden grass in front" loading="lazy" decoding="async"></div></figure>
     <div class="plan-copy">
@@ -221,6 +328,11 @@
     <div class="bk-end"><p class="bk-sum" aria-live="polite"></p><button class="pill pill--solid bk-action" type="submit"><span>Request these dates</span></button><p class="bk-note" aria-live="polite"></p><p class="bk-foot bk-foot--bar">Booked nights are closed. The request is free; Smári and Íris confirm and send a secure link to pay. Design preview: prices are not quoted yet.</p></div>
   </form></dialog>
 </main>
+
+<div class="dock" data-dock inert>
+  <p class="dock-t"><span class="label">Eyvík · Five cottages</span><span class="dock-s">A hot tub on every deck</span></p>
+  <button class="pill pill--solid dock-b" type="button" data-book data-house="A" aria-haspopup="dialog"><span>Check dates</span></button>
+</div>
 
 <footer class="foot">
   <div class="badge" aria-hidden="true">
