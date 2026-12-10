@@ -19,7 +19,7 @@
 <script>(function(){var e=document.documentElement;function n(t){e.getAttribute("data-input")!==t&&e.setAttribute("data-input",t)}addEventListener("pointerdown",function(){n("pointer")},!0),addEventListener("keydown",function(t){t.key==="Shift"||t.key==="Control"||t.key==="Alt"||t.key==="Meta"||n("key")},!0)})();</script>
 <link rel="stylesheet" href="assets/vendor/focus-guard.css">
 <link rel="stylesheet" href="assets/vendor/sndr-booking.css">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body class="on-hero">
 <a class="skip" href="#main">Skip to content</a>
@@ -330,8 +330,19 @@
 </main>
 
 <div class="dock" data-dock inert>
-  <p class="dock-t"><span class="label">Eyvík · Five cottages</span><span class="dock-s">A hot tub on every deck</span></p>
-  <button class="pill pill--solid dock-b" type="button" data-book data-house="A" aria-haspopup="dialog"><span>Check dates</span></button>
+  <div class="dk-cal" id="dk-cal" data-dk-cal role="dialog" aria-label="Choose your nights" tabindex="-1" data-lenis-prevent hidden>
+    <div class="dk-h"><p class="dk-m"></p><span class="dk-nav"><button class="dk-prev" type="button" aria-label="Previous month"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="dk-next" type="button" aria-label="Next month"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></span></div>
+    <div class="dk-dow" aria-hidden="true"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
+    <div class="dk-days"></div>
+    <p class="dk-note" aria-live="polite">Choose your arrival</p>
+  </div>
+  <div class="dk-row">
+    <button class="dk-when" type="button" data-dk-when aria-expanded="false" aria-controls="dk-cal">
+      <span class="dk-f"><span class="dk-l">Check in</span><span class="dk-v" data-dk-from>Add date</span></span>
+      <span class="dk-f"><span class="dk-l">Check out</span><span class="dk-v" data-dk-to>Add date</span></span>
+    </button>
+    <button class="pill pill--solid dk-book" type="button" data-dk-book aria-haspopup="dialog"><span>Book</span></button>
+  </div>
 </div>
 
 <footer class="foot">
@@ -350,7 +361,7 @@
 <script src="assets/vendor/gsap.min.js" defer></script>
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/vendor/lenis.min.js" defer></script>
-<script src="assets/vendor/sndr-booking.js" defer></script>
-<script src="app.js" defer></script>
+<script src="assets/vendor/sndr-booking.js?v=4" defer></script>
+<script src="app.js?v=4" defer></script>
 </body>
 </html>
